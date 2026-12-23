@@ -144,7 +144,10 @@ def ord():
         
         e3 = input('Введите ингредиент: ').strip().lower()
 
-
+        if e1 in bag and e2 in bag and e3 in bag:
+            bag.remove(e1)
+            bag.remove(e2)
+            bag.remove(e3)
 
         if e1 in potion and e2 in potion and e3 in potion:
             print('Вы идеально приготовили зелье!')
