@@ -1,60 +1,27 @@
-import random as rnd
+import datetime as dt
+
+now = dt.datetime.now()
+print(now)
+
+today = dt.date.today()
+print(today)
+
+new_year = dt.date(2026, 12, 31)
+print(new_year)
+
+print(now.year)
+print(now.month)
+print(now.day)
+print(now.hour)
+print(now.minute)
+print(now.second)
+print(now.microsecond)
 
 
-items = [ 'фиолетовая крапива',
-          'целебная ромашка',
-          'крылья бабочки',
-          'свежая мята',
-          'белая роза',
-          'снежный батат',
-          'рождественский леденец',
-          'клюв пингвина',
-          'уши эльфа',
-          'подснежник',
-          'клык дракона',
-          'венерина мухоловка',
-          'светящиеся ягоды',
-          'гриб-паразит',
-          'рог единорога'
-]
 
-pro = {
-    'фиолетовая крапива': ('жжет язык'),
-    'целебная ромашка': ('сонливит'),
-    'крылья бабочки': ('вяжет язык'),
-    'свежая мята': ('пахнет свежестью'),
-    'белая роза': ('колется'),
-    'снежный батат': ('охолождает'),
-    'рождественский леденец': ('очень сладкое'),
-    'клюв пингвина': ('повышает тепло'),
-    'уши эльфа': ('дарует мудрость'),
-    'подснежник': ('напоминает о весне'),
-    'клык дракона': ('увеличивает силу'),
-    'венерина мухоловка': ('почему-то кусается'),
-    'светящиеся ягоды': ('кисло-сладкое'),
-    'гриб-паразит': ('забирает силы'),
-    'рог единорога': ('дарит счастье')
-}
+now = dt.datetime.now()
+print(now)
 
-potion = rnd.sample(items, 3)
+print(f"Сегодня {now.year} год {now.month} месяц {now.day} число")
 
-e = [pro[i] for i in potion]
-
-print(f'Это зелье {", ".join(e)}')
-
-
-e1 = input('Введите ингредиент: ').strip().lower()
-e2 = input('Введите ингредиент: ').strip().lower()
-e3 = input('Введите ингредиент: ').strip().lower()
-
-
-if e1 in potion and e2 in potion and e3 in potion:
-    print('Вы идеально приготовили зелье!')
-elif e1 in potion and e2 in potion or e1 in potion and e3 in potion or e2 in potion and e3 in potion:
-    print('Вы смогли приготовить зелье')
-elif e1 in potion or e2 in potion or e3 in potion:
-    print('Вы не смогли приготовить зелье')
-else:
-    print('Вы не смогли приготовить зелье')
-
-
+print(f"Сейчас {now.hour} часов {now.minute} минут {now.second} секунд {now.microsecond} микросекунд")
