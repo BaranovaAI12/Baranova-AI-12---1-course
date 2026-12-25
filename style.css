@@ -1,0 +1,41 @@
+* {
+    box-sizing: border-box;
+}
+
+
+body {
+    background-color: rgb(245, 230, 213);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+}
+
+.container {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+main {
+    padding-bottom: 30px;
+    padding-top: 30px;
+}
+
+.card {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.card-info {
+    background-color: rgb(155, 229, 159);
+    border-radius: 10px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+
+}
+
+
+
