@@ -1,13 +1,20 @@
-import datetime
+import random
 
-date = datetime.date(2026, 12, 31)
-print(date.strftime("%d///%m///%Y"))
+def dnd():
+    while True:
+        num1 = random.randint(1, 20)
+        num2 = random.randint(1, 20)
+        if num1 == 20 and num2 == 20:
+                print("Критическая удача!")
+        elif num1 == 1  and num2 == 1:
+                print("Критическая неудача!")
+        elif num1 + num2 == 40 or num1 + num2 == 3:
+                print("Легендарный бросок!")
+        else:
+                print(f"{num1 + num2}, Итоговый урон: {(num1 + num2) * 2}")
+        answer = input("Сыграть еще? (да/нет): ").strip().lower()
+        if answer != "да":
+                print("Игра окончена")
+                break
 
-now = datetime.datetime.now()
-print(now.strftime("%H:%M:%S"))
-
-
-date1 = datetime.datetime.now()
-print(date1.strftime('%d.-%m.-%Y'))
-print(date1.strftime('%H::%M::%S'))
-
+dnd()
